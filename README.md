@@ -26,21 +26,29 @@ Para cada perfil analisado, escolherei de 3 a 5 softwares populares em cada ano 
 
 
 ## Status do Projeto
+
 - [ ] **Fase 1: Coleta de dados** - Em andamento.
-- [ ] **Fase 2: Tratamento e análise exploratória (EDA)** - A ser realizada.
-- [ ] **Fase 3: Definição das configurações de hardware** - A ser realizada.
-- [ ] **Fase 4: Análise de preços e poder de compra** - A ser realizada.
-- [ ] **Fase 5: Visualização dos resultados e conclusões** - A ser realizada.
+  - [x] IPCA geral
+  - [x] Salário mínimo
+  - [ ] Rendimento médio
+  - [ ] IPCA de computadores pessoais
+  - [ ] Requisitos de software
+  - [ ] Histórico de preços de hardware
+- [ ] **Fase 2: Tratamento e análise exploratória (EDA)**
+- [ ] **Fase 3: Definição das configurações de hardware**
+- [ ] **Fase 4: Análise de preços e poder de compra**
+- [ ] **Fase 5: Visualização dos resultados e conclusões**
 
 
 ## O que já foi feito
 
-* **IPCA:** coletei a série mensal pela API do Banco Central, de janeiro de 2015 a novembro de 2026.
-* **Índice de preços:** montei um índice acumulado (janeiro de 2015 = 100) para corrigir valores de datas diferentes.
-
+* **IPCA:** coleta, tratamento e validação da série mensal pela API do Banco Central, de janeiro de 2015 a novembro de 2026.
+* **Índice de preços:** construção de um índice acumulado (janeiro de 2015 = 100) para corrigir valores de datas diferentes.
+* **Salário mínimo:** coleta, tratamento e validação da série mensal pela API do Banco Central, utilizando o mesmo período do IPCA.
 
 ## Próximos passos
 
-* Coletar salário mínimo, rendimento médio e IPCA de computadores pessoais.
+* Integrar os dados de IPCA e salário mínimo para analisar a evolução do salário mínimo real.
+* Coletar dados de rendimento médio e IPCA de computadores pessoais.
 * Conseguir o histórico de preços de hardware.
-* Escolher os softwares de cada perfil e levantar os requisitos.
+* Escolher os softwares de cada perfil e levantar seus requisitos de hardware.
