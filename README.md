@@ -1,6 +1,6 @@
 # Análise de Preço de Hardware (Hardware Price Analysis)
 
-A ideia desse projeto é responder à pergunta principal: **ficou mais caro para o brasileiro adquirir computadores adequados a diferentes perfis de uso?**. Para responder à essa pergunta, vou considerar a evolução dos requisitos recomendados de hardware dos softwares mais populares para cada uso, a inflação e o poder de compra da população.
+A ideia desse projeto é responder à pergunta principal: **ficou mais caro para o brasileiro adquirir computadores adequados a diferentes perfis de uso?** Para responder à essa pergunta, vou considerar a evolução dos requisitos recomendados de hardware dos softwares mais populares para cada uso, a inflação e o poder de compra da população.
 
 
 ## Perfis de uso analisados
@@ -12,7 +12,7 @@ A ideia desse projeto é responder à pergunta principal: **ficou mais caro para
 
 ## Como pretendo fazer
 
-Para cada perfil analisado, escolherei de 3 a 5 softwares populares em cada ano e usar os requisitos recomendados deles para definir o computador. A análise <u>provavelmente</u> será feita em anos alternados, e o ano inicial depende dos dados de preços que eu encontrar.
+Para cada perfil analisado, escolherei de 3 a 5 softwares populares em cada ano e usar os requisitos recomendados deles para definir o computador. A análise <ins>provavelmente</ins> será feita em anos alternados, e o ano inicial depende dos dados de preços que eu encontrar.
 
 
 ## Dados utilizados
