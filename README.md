@@ -1,6 +1,6 @@
 # Análise de Preços de Hardware (Hardware Price Analysis)
 
-A ideia desse projeto é responder à pergunta principal: **ficou mais caro para o brasileiro adquirir computadores adequados a diferentes perfis de uso?** Para responder a essa pergunta, vou considerar a evolução dos requisitos recomendados de hardware dos softwares mais populares para cada uso, os preços dos componentes, a inflação e o poder de compra da população.
+A ideia desse projeto é responder à pergunta principal: **ficou mais caro para o brasileiro adquirir computadores adequados a diferentes perfis de uso?** Para responder a essa pergunta, vou considerar a evolução dos requisitos recomendados de hardware dos softwares mais populares para cada perfil de uso, os preços dos componentes, a inflação e o poder de compra da população.
 
 
 ## Perfis de uso analisados
@@ -10,7 +10,7 @@ A ideia desse projeto é responder à pergunta principal: **ficou mais caro para
 * **Avançado:** jogos com alta exigência gráfica, edição de vídeos, modelagem 3D e renderização.
 
 
-## Como pretendo fazer
+## Metodologia proposta
 
 Para cada perfil analisado, escolherei de 3 a 5 softwares populares em cada ano e utilizarei seus requisitos recomendados para definir uma configuração adequada. A análise será realizada, a princípio, em anos alternados, e o ano inicial dependerá da disponibilidade dos dados históricos de preços.
 
@@ -22,7 +22,7 @@ Para cada perfil analisado, escolherei de 3 a 5 softwares populares em cada ano 
 * **IPCA (inflação geral):** para comparar preços de anos diferentes considerando a perda de valor do real.
 * **Salário mínimo:** para calcular quantos salários são necessários para comprar um componente ou um computador.
 * **Rendimento médio da população ocupada:** para dar uma visão mais abrangente do poder de compra.
-* **IPCA de computadores pessoais:** para ver se os computadores encareceram mais ou menos que os demais produtos.
+* **IPCA de computadores pessoais:** para comparar a evolução dos preços dos computadores com a inflação geral.
 
 
 ## Status do Projeto
