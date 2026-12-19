@@ -17,7 +17,7 @@ Para cada perfil analisado, escolherei de 3 a 5 softwares populares em cada ano 
 
 ## Dados utilizados
 
-* **Preços de hardware:** fontes e período ainda em definição.
+* **Preços de hardware:** API de dados do [SetupBarato](https://setupbarato.com.br), com preços semanais de placas de vídeo, processadores e memórias RAM, desde junho de 2026. Para os anos anteriores, a fonte ainda está em definição.
 * **Requisitos de software:** para identificar a evolução das necessidades de hardware de cada perfil de uso.
 * **IPCA (inflação geral):** para comparar preços de anos diferentes considerando a perda de valor do real.
 * **Salário mínimo:** para calcular quantos salários são necessários para comprar um componente ou um computador.
@@ -34,6 +34,8 @@ Para cada perfil analisado, escolherei de 3 a 5 softwares populares em cada ano 
   - [ ] IPCA de computadores pessoais
   - [ ] Requisitos de software
   - [ ] Histórico de preços de hardware
+    - [x] SetupBarato
+    - [ ] Fontes com histórico anterior a junho de 2026
 - [ ] **Fase 2: Tratamento e análise exploratória (EDA)**
 - [ ] **Fase 3: Definição das configurações de hardware**
 - [ ] **Fase 4: Análise de preços e poder de compra**
@@ -45,10 +47,17 @@ Para cada perfil analisado, escolherei de 3 a 5 softwares populares em cada ano 
 * **IPCA:** coleta, tratamento e validação da série mensal pela API do Banco Central, de janeiro de 2015 a novembro de 2026.
 * **Índice de preços:** construção de um índice acumulado (janeiro de 2015 = 100) para corrigir valores de datas diferentes.
 * **Salário mínimo:** coleta, tratamento e validação da série mensal pela API do Banco Central, utilizando o mesmo período do IPCA.
+* **Preços de hardware (SetupBarato):** coleta, via API, do histórico semanal de processadores, placas de vídeo e memórias RAM, e checagens de valores ausentes e duplicados.
+* **Segurança:** gerenciamento de credenciais por meio de variáveis de ambiente e configuração do `.gitignore` para proteger credenciais e dados de distribuição restrita.
 
 ## Próximos passos
 
+* Realizar o tratamento e a padronização dos dados do SetupBarato.
 * Integrar os dados de IPCA e salário mínimo para analisar a evolução do salário mínimo real.
 * Coletar dados de rendimento médio e IPCA de computadores pessoais.
-* Conseguir o histórico de preços de hardware.
+* Buscar o histórico de preços de hardware anterior a junho de 2026.
 * Escolher os softwares de cada perfil e levantar seus requisitos de hardware.
+
+## Fonte e uso dos dados
+
+Os preços de hardware (desde Junho de 2026) vêm da API do [SetupBarato](https://setupbarato.com.br), usada exclusivamente para fins de estudo e sem fins comerciais. Em respeito às [condições de uso da API](https://setupbarato.com.br/dados), os datasets coletados não são distribuídos neste repositório. O código e a metodologia são disponibilizados para fins de reprodutibilidade, mediante obtenção de uma chave de acesso própria.
